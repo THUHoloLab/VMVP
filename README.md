@@ -1,4 +1,4 @@
-# MOVS · A versatile metasurface vision processor for efficient perception
+# VMVS · A versatile metasurface vision processor for efficient perception
 
 MOVS uses a single passive metasurface to extract nine feature maps in one shot. The metasurface multiplexes vortex-phase and directional phase-step kernels for optical convolution before photodetection. A lightweight digital backend uses these maps for image classification, video-based human action recognition, and noise-robust imaging.
 

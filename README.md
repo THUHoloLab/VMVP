@@ -1,6 +1,6 @@
 # VMVP · A versatile metasurface vision processor for efficient perception
 
-MOVS uses a single passive metasurface to extract nine feature maps in one shot. The metasurface multiplexes vortex-phase and directional phase-step kernels for optical convolution before photodetection. A lightweight digital backend uses these maps for image classification, video-based human action recognition, and noise-robust imaging.
+VMVP uses a single passive metasurface to extract nine feature maps in one shot. The metasurface multiplexes vortex-phase and directional phase-step kernels for optical convolution before photodetection. A lightweight digital backend uses these maps for image classification, video-based human action recognition, and noise-robust imaging.
 
 This repository contains Python code for optical feature modeling and the digital backend, along with scripts for working with precomputed feature maps. The feature-map evaluation below runs on a CPU and uses stored optical measurements as input.
 
